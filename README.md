@@ -8,4 +8,6 @@ Bu iş “Verilənlərin strukturu və alqoritmlər” fənni çərçivəsində 
 Məlumatların strukturlaşdırılması, analitik düşüncə və fənn üzrə verdiyi dəyərli istiqamətlərə görə müəllimimiz Ramin Kazımov-a səmimi təşəkkürümü bildirirəm.
 Rəy və təkliflərinizi məmnuniyyətlə oxuyaram!
 #PowerBI #SQL #DataAnalytics #DataVisualization #DataStructuresAndAlgorithms #Dashboard #TechEducation
+
+
 ![Dashboard](dashboard.jpeg)
